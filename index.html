@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusDesk | Student Management</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand"><span class="brand-mark">C</span><span>CampusDesk</span></div>
+    <p class="nav-label">WORKSPACE</p>
+    <a class="nav-item active" href="#dashboard">▦ <span>Dashboard</span></a>
+    <a class="nav-item" href="#students">♙ <span>Students</span></a>
+    <div class="sidebar-note"><strong>Cloud-ready project</strong><p>Student records demo hosted as a static website on AWS S3.</p></div>
+    <div class="profile"><div class="avatar">PM</div><div><strong>Project Admin</strong><small>Administrator</small></div></div>
+  </aside>
+
+  <main class="main" id="dashboard">
+    <header class="topbar"><div><p class="eyebrow">OVERVIEW</p><h1>Student Dashboard</h1></div><div class="top-actions"><span class="status"><i></i> Demo environment</span><span class="date" id="today"></span></div></header>
+    <section class="welcome"><div><p class="eyebrow light">CAMPUS MANAGEMENT</p><h2>Manage your students<br/>with confidence.</h2><p class="welcome-copy">A simple, responsive student record dashboard for academic administration.</p></div><div class="welcome-art">✦</div></section>
+    <section class="stats" aria-label="Student statistics">
+      <article class="stat-card"><span class="stat-icon purple">♙</span><p>Total Students</p><strong id="totalCount">4</strong><small>Registered records</small></article>
+      <article class="stat-card"><span class="stat-icon green">✓</span><p>Active Students</p><strong id="activeCount">3</strong><small>Currently enrolled</small></article>
+      <article class="stat-card"><span class="stat-icon orange">▤</span><p>Departments</p><strong>4</strong><small>Academic departments</small></article>
+    </section>
+    <section class="panel" id="students">
+      <div class="panel-heading"><div><p class="eyebrow">DIRECTORY</p><h2>Student records</h2></div><button class="primary-btn" id="addBtn">＋ Add student</button></div>
+      <div class="toolbar"><label class="search">⌕ <input id="searchInput" type="search" placeholder="Search by name, roll no. or department" /></label><span class="record-count" id="recordCount">4 records</span></div>
+      <div class="table-wrap"><table><thead><tr><th>STUDENT</th><th>ROLL NUMBER</th><th>DEPARTMENT</th><th>YEAR</th><th>STATUS</th></tr></thead><tbody id="studentRows"></tbody></table></div>
+      <p class="footnote">Demo data is stored in this browser only. This static project does not connect to a live student database.</p>
+    </section>
+    <footer>CampusDesk · Student Management System · AWS S3 deployment demo</footer>
+  </main>
+
+  <dialog id="studentDialog"><form id="studentForm" method="dialog"><div class="dialog-head"><div><p class="eyebrow">NEW RECORD</p><h2>Add student</h2></div><button type="button" class="close-btn" id="closeBtn">×</button></div><label>Full name<input name="name" required placeholder="e.g. Aditi Sharma" /></label><label>Roll number<input name="roll" required placeholder="e.g. 2024101001" /></label><label>Department<select name="dept"><option>Computer Science</option><option>Information Technology</option><option>Electronics</option><option>Management</option></select></label><label>Year<select name="year"><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option></select></label><button class="primary-btn submit-btn" type="submit">Save student</button></form></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
