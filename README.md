@@ -1,19 +1,42 @@
-# CampusDesk — Student Management System
+# CampusDesk Pro — Student Management System
 
-A responsive static student-management dashboard demo built with HTML, CSS and vanilla JavaScript.
+An academic front-end project demonstrating a student administration dashboard.
+
+## Features
+- Dashboard with student, active enrollment, fee collection and attendance summaries
+- Student directory with add, edit, delete, search and filters
+- Daily attendance marking by date
+- Fee management with paid/pending status
+- Reports and department distribution
+- CSV export for student and fee records
+- Print-friendly report view
+- Light/dark theme
+- Responsive layout for desktop and mobile
+- Browser localStorage persistence
+
+## Technology
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- Browser localStorage API
+- Amazon S3 static website hosting (deployment target)
 
 ## Run locally
-Open `index.html` in a browser. No build tools or dependencies are required.
+1. Download or clone this repository.
+2. Open `index.html` in a modern browser.
 
-## Deploy to AWS S3 (static website hosting)
-1. Create an S3 bucket with a globally unique name in your chosen AWS Region.
-2. Upload `index.html`, `styles.css`, and `script.js` to the bucket root.
-3. In bucket Properties, enable Static website hosting and set `index.html` as the index document.
-4. Configure public access only if your assignment requires a public endpoint; understand the security warning and use a dedicated demo bucket with no sensitive data. Prefer CloudFront + Origin Access Control for a production setup.
-5. Open the S3 website endpoint shown in the bucket Properties.
+No build tools or package installation are required.
 
-## GitHub
-Create a new public repository and upload the three site files plus this README.
+## Deploy to Amazon S3
+1. Open the S3 bucket configured for static website hosting.
+2. Upload `index.html`, `styles.css`, `script.js` and this README if desired.
+3. Ensure `index.html` is configured as the index document.
+4. Apply only the public-read access configuration required for static website hosting.
+5. Open the S3 website endpoint to test the project.
 
 ## Important scope note
-This is a front-end demonstration. The sample student records are fictional and changes are held only in the browser memory. There is no authentication, backend API, or persistent database.
+This is a front-end academic demonstration. Data is stored in the current browser using localStorage and is not shared across devices or users. It does not include a secure login, server-side API, database, or production access controls. All included student records are fictional sample data. Do not enter real personal or confidential student information.
+
+## Author
+Prabhat Maurya  
+Roll No.: 202410101110296
